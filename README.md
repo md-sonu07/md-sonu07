@@ -52,12 +52,6 @@
     </tr>
 </table>
 
-
-<div align="center">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=md-sonu07&layout=compact&theme=tokyonight" 
-         alt="Top Languages" />
-</div>
-
 ### ⚡ Tech Stack & Tools:
 
 <div align="center">
@@ -68,7 +62,6 @@
 
 ### 📊 GitHub Insights & Achievements:
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=md-sonu07&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=md-sonu07&theme=tokyonight" alt="GitHub Streak" />
 </div>
 
