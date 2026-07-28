@@ -29,23 +29,23 @@
                 </tr>
                 <tr>
                     <td><strong>HTML</strong></td>
-                    <td><img src="https://img.shields.io/badge/HTML-80%25-orange" alt="HTML" /></td>
+                    <td><img src="https://img.shields.io/badge/HTML-95%25-orange" alt="HTML" /></td>
                 </tr>
                 <tr>
                     <td><strong>CSS</strong></td>
-                    <td><img src="https://img.shields.io/badge/CSS-80%25-blue" alt="CSS" /></td>
+                    <td><img src="https://img.shields.io/badge/CSS-95%25-blue" alt="CSS" /></td>
                 </tr>
                 <tr>
                     <td><strong>JavaScript</strong></td>
-                    <td><img src="https://img.shields.io/badge/JavaScript-50%25-yellow" alt="JavaScript" /></td>
+                    <td><img src="https://img.shields.io/badge/JavaScript-80%25-yellow" alt="JavaScript" /></td>
                 </tr>
                 <tr>
                     <td><strong>React JS</strong></td>
-                    <td><img src="https://img.shields.io/badge/React-50%25-lightblue" alt="React JS" /></td>
+                    <td><img src="https://img.shields.io/badge/React-90%25-lightblue" alt="React JS" /></td>
                 </tr>
                 <tr>
                     <td><strong>C Language</strong></td>
-                    <td><img src="https://img.shields.io/badge/C-55%25-green" alt="C Language" /></td>
+                    <td><img src="https://img.shields.io/badge/C-70%25-green" alt="C Language" /></td>
                 </tr>
             </table>
         </td>
