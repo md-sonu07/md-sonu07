@@ -76,47 +76,47 @@
 ### 🚀 Featured Projects
 
 #### 🏢 Company Platforms (CRMS TECH)
-| Project | Description | Live |
-| :--- | :--- | :--- |
-| **CRMSTECH** | Software services & certified internship platform | [crmstech.com](https://crmstech.com/) |
-| **Prayogshala** | STEM education, robotics, drones & lab setup platform | [prayogshala.cc](https://www.prayogshala.cc/) |
-| **CRMS School** | Complete school management ERP (50+ modules) | [school.crmstech.com](https://school.crmstech.com/) |
-| **CRMS Studio** | Multi-vertical SaaS OS for studios & study libraries | [studio.crmstech.com](https://studio.crmstech.com/) |
-| **CRMS View** | Smart classroom OS & interactive board platform | [view.crmstech.com](https://view.crmstech.com/) |
-| **Digital Mitra CRM** | 3-stage multi-tenant institute CRM & fee ledger | [digitalmitra.crmstech.com](https://digitalmitra.crmstech.com/) |
-| **CRMS Careers** | Online jobs & internship application portal | [jobs.crmstech.com](https://jobs.crmstech.com/) |
+| Project | Category | Description | Live |
+| :--- | :--- | :--- | :--- |
+| **CRMSTECH** | Company Site | Software services, web development & certified internship platform | [crmstech.com](https://crmstech.com/) |
+| **Prayogshala** | EdTech / STEM | STEM education, robotics, drones, AI labs & school setup platform | [prayogshala.cc](https://www.prayogshala.cc/) |
+| **CRMS School** | School ERP | Complete school management ERP covering 50+ academic & admin modules | [school.crmstech.com](https://school.crmstech.com/) |
+| **CRMS Studio** | SaaS OS | Multi-vertical operating system for coaching studios & study libraries | [studio.crmstech.com](https://studio.crmstech.com/) |
+| **CRMS View** | Classroom OS | Smart classroom OS & interactive digital board platform for schools | [view.crmstech.com](https://view.crmstech.com/) |
+| **Digital Mitra CRM** | Multi-Tenant CRM | 3-stage multi-tenant institute CRM, lead pipeline & automated fee ledger | [digitalmitra.crmstech.com](https://digitalmitra.crmstech.com/) |
+| **CRMS Careers** | Careers Portal | Online job listings, internship applications & candidate tracking portal | [jobs.crmstech.com](https://jobs.crmstech.com/) |
 
 #### 🤝 Client Websites & Portals
-| Project | Description | Links |
-| :--- | :--- | :--- |
-| **Zoya Education Center** | Jobs, results, admit cards & exam syllabi portal | [Live](https://zoyaeducation.com/) · [Code](https://github.com/md-sonu07/zeck) |
-| **Ayushmann Group of Institutions** | Classes 1–12, Foundation, NEET & JEE coaching site | [Live](https://www.ayushmansikhsha.com/) |
-| **Raksha Hostels** | Student living platform in Greater Noida | [Live](https://rakshahostel.com/) |
-| **RakshaTour** | Curated Kashmir tour packages & travel portal | [Live](https://rakshatour.com/) |
-| **Sanjay Kumar Jha & Associates** | Chartered Accountancy firm corporate website | [Live](https://caskja.com/) |
-| **Dr. Md. Aashik Clinic** | Primary healthcare & emergency clinic website | [Live](https://md-sonu07.github.io/dr.md.aashik/) · [Code](https://github.com/md-sonu07/dr.md.aashik) |
-| **Azam Computer** | Courses & local center client website | [Live](https://md-sonu07.github.io/ar-computer/) · [Code](https://github.com/md-sonu07/ar-computer) |
+| Project | Type | Description | Links |
+| :--- | :--- | :--- | :--- |
+| **Zoya Education Center** | Education Portal | Jobs, exam results, admit cards, notifications & syllabi portal | [Live](https://zoyaeducation.com/) · [Code](https://github.com/md-sonu07/zeck) |
+| **Ayushmann Group of Institutions** | Coaching Institute | Classes 1–12, Foundation, NEET & JEE coaching website & admissions | [Live](https://www.ayushmansikhsha.com/) |
+| **Raksha Hostels** | Student Housing | Student accommodation, amenities & booking website in Greater Noida | [Live](https://rakshahostel.com/) |
+| **RakshaTour** | Travel Portal | Curated Kashmir tour packages, itineraries & travel inquiry portal | [Live](https://rakshatour.com/) |
+| **Sanjay Kumar Jha & Associates** | CA Firm | Corporate website for Chartered Accountancy & advisory practice | [Live](https://caskja.com/) |
+| **Dr. Md. Aashik Clinic** | Healthcare | Primary healthcare, appointments & emergency clinic website | [Live](https://md-sonu07.github.io/dr.md.aashik/) · [Code](https://github.com/md-sonu07/dr.md.aashik) |
+| **Azam Computer** | Training Center | Courses catalog, center details & inquiry website for local institute | [Live](https://md-sonu07.github.io/ar-computer/) · [Code](https://github.com/md-sonu07/ar-computer) |
 
 #### 💡 Web Apps, Products & Tools
-| Project | Category | Stack | Links |
+| Project | What It Does | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **WasteChakra** | Web App | `React` `Tailwind` `AI` | [Live](https://waste-chakra.vercel.app/) · [Code](https://github.com/md-sonu07/WasteChakra) |
-| **SkoolNet** | Web App | `React` `Django` `TanStack Query` | [Live](https://skoolnet-g481-olive.vercel.app/) · [Code](https://github.com/md-sonu07/skoolnet) |
-| **MomScrunch** | Web App | `React` `Django` `Leaflet` | [Live](https://momscrunch.vercel.app/) · [Code](https://github.com/md-sonu07/momscrunch) |
-| **Spotly** | Web App | `React` `Maps` `Tailwind` | [Live](https://spotly-flax.vercel.app/) |
-| **Dev Adda** | Web App | `React` `Node` `MongoDB` | [Live](https://dev-adda-news.vercel.app/) · [Code](https://github.com/md-sonu07/dev.adda) |
-| **Ledgero** | Web App | `React` `Django` `Redux` | [Live](https://ledgero-dusky.vercel.app/) · [Code](https://github.com/md-sonu07/Ledgero) |
-| **LabourSathi** | Web App | `React` `Zustand` `Tailwind` | [Live](https://laboursathi.vercel.app/) · [Code](https://github.com/md-sonu07/LabourSathi) |
-| **CafeSnap** | Web App | `React` `Python` `ONNX` | [Live](https://cafe-snapp.vercel.app/) · [Code](https://github.com/md-sonu07/CafeSnap) |
-| **CareerSync** | Web App | `React` `Django` `Redux` | [Live](https://careersync-omega.vercel.app/) · [Code](https://github.com/md-sonu07/careersync) |
-| **ClixCLI + Site** | Web App / CLI | `Next.js` `TS` `Node.js` | [Live](https://clix-website.vercel.app/) · [Web](https://github.com/md-sonu07/clix) · [CLI](https://github.com/md-sonu07/clix-cli) |
-| **QServe** | Web App | `React` `Socket.IO` `shadcn/ui` | [Live](https://qserve.vercel.app/menu) · [Code](https://github.com/md-sonu07/QServe) |
-| **MakhanaWeb** | Web App | `Laravel` `Inertia.js` `TS` | [Code](https://github.com/md-sonu07/makhanaweb) |
-| **Kyro** | AI / Desktop | `Electron` `FastAPI` `Playwright` | [Code](https://github.com/md-sonu07/Kyro) |
-| **BugScope** | SDK | `TypeScript` `React` `Next.js` | [Code](https://github.com/md-sonu07/BugsCopy) |
-| **FileView** | Extension | `React` `Vite` `Chrome Ext.` | [Code](https://github.com/md-sonu07/FileView) |
-| **NEST-Practice** | Backend Lab | `NestJS` `TypeScript` `Docker` | [Code](https://github.com/md-sonu07/NEST-Practice) |
-| **AWS-floci** | Cloud Lab | `AWS` `Floci` `Shell` | [Code](https://github.com/md-sonu07/AWS-floci) |
+| **WasteChakra** | AI-powered smart waste sorting, recycling & eco-tracking app | `React` `Tailwind` `AI` | [Live](https://waste-chakra.vercel.app/) · [Code](https://github.com/md-sonu07/WasteChakra) |
+| **SkoolNet** | Multi-institution school management system & attendance suite | `React` `Django` `TanStack Query` | [Live](https://skoolnet-g481-olive.vercel.app/) · [Code](https://github.com/md-sonu07/skoolnet) |
+| **MomScrunch** | Home-cooked meal marketplace with live location & map discovery | `React` `Django` `Leaflet` | [Live](https://momscrunch.vercel.app/) · [Code](https://github.com/md-sonu07/momscrunch) |
+| **Spotly** | Interactive map-based place discovery & curated spots platform | `React` `Maps` `Tailwind` | [Live](https://spotly-flax.vercel.app/) |
+| **Dev Adda** | Full-stack developer news aggregator, articles & community feed | `React` `Node` `MongoDB` | [Live](https://dev-adda-news.vercel.app/) · [Code](https://github.com/md-sonu07/dev.adda) |
+| **Ledgero** | Expense ledger, budgeting & financial tracking web application | `React` `Django` `Redux` | [Live](https://ledgero-dusky.vercel.app/) · [Code](https://github.com/md-sonu07/Ledgero) |
+| **LabourSathi** | Workforce hiring & local skilled-worker discovery marketplace | `React` `Zustand` `Tailwind` | [Live](https://laboursathi.vercel.app/) · [Code](https://github.com/md-sonu07/LabourSathi) |
+| **CafeSnap** | Menu photo studio with browser/ONNX background removal | `React` `Python` `ONNX` | [Live](https://cafe-snapp.vercel.app/) · [Code](https://github.com/md-sonu07/CafeSnap) |
+| **CareerSync** | Job search tracker, resume tools & application pipeline app | `React` `Django` `Redux` | [Live](https://careersync-omega.vercel.app/) · [Code](https://github.com/md-sonu07/careersync) |
+| **ClixCLI + Site** | Developer CLI scaffolding tool paired with its Next.js docs site | `Next.js` `TS` `Node.js` | [Live](https://clix-website.vercel.app/) · [Web](https://github.com/md-sonu07/clix) · [CLI](https://github.com/md-sonu07/clix-cli) |
+| **QServe** | QR-based restaurant digital menu & real-time table ordering app | `React` `Socket.IO` `shadcn/ui` | [Live](https://qserve.vercel.app/menu) · [Code](https://github.com/md-sonu07/QServe) |
+| **MakhanaWeb** | Full-stack e-commerce storefront built with Laravel & Inertia.js | `Laravel` `Inertia.js` `TS` | [Code](https://github.com/md-sonu07/makhanaweb) |
+| **Kyro** | Autonomous desktop AI agent with voice & browser automation | `Electron` `FastAPI` `Playwright` | [Code](https://github.com/md-sonu07/Kyro) |
+| **BugScope** | Embeddable bug-reporting SDK & issue triage dashboard | `TypeScript` `React` `Next.js` | [Code](https://github.com/md-sonu07/BugsCopy) |
+| **FileView** | Lightweight Chrome extension for instant in-browser file preview | `React` `Vite` `Chrome Ext.` | [Code](https://github.com/md-sonu07/FileView) |
+| **NEST-Practice** | NestJS backend architecture, modules & containerized API lab | `NestJS` `TypeScript` `Docker` | [Code](https://github.com/md-sonu07/NEST-Practice) |
+| **AWS-floci** | Local AWS service workflows & cloud automation practice repo | `AWS` `Floci` `Shell` | [Code](https://github.com/md-sonu07/AWS-floci) |
 
 👉 Browse the complete interactive archive at **[danishdev.in/projects/all](https://danishdev.in/projects/all)**
 
@@ -132,15 +132,14 @@
 
 ### 📬 Connect With Me
 
-| Platform | Link |
-| :--- | :--- |
-| **Portfolio** | [danishdev.in](https://danishdev.in/) |
-| **All Projects** | [danishdev.in/projects/all](https://danishdev.in/projects/all) |
-| **LinkedIn** | [linkedin.com/in/md-sonu](https://www.linkedin.com/in/md-sonu/) |
-| **Instagram** | [@danish_farhan07](https://www.instagram.com/danish_farhan07/) |
-| **Email** | [mdd301396@gmail.com](mailto:mdd301396@gmail.com) |
+| 🌐 Portfolio | 🚀 All 38 Projects | 💼 LinkedIn |
+| :---: | :---: | :---: |
+| Live demos, case studies &amp; interactive resume<br/><br/>**[danishdev.in →](https://danishdev.in/)** | Complete archive · 31 live across 5 categories<br/><br/>**[danishdev.in/projects/all →](https://danishdev.in/projects/all)** | Experience, internships &amp; direct messaging<br/><br/>**[linkedin.com/in/md-sonu →](https://www.linkedin.com/in/md-sonu/)** |
+| **📸 Instagram** | **✉️ Email** | **🐙 GitHub** |
+| Dev updates, reels &amp; behind-the-scenes<br/><br/>**[@danish_farhan07 →](https://www.instagram.com/danish_farhan07/)** | Best for roles, freelance &amp; collaborations<br/><br/>**[mdd301396@gmail.com →](mailto:mdd301396@gmail.com)** | 49 repos (27 public · 22 private)<br/><br/>**[github.com/md-sonu07 →](https://github.com/md-sonu07)** |
+
+<br/>
 
 <div align="center">
-  <br/>
-  <sub><i>"Clean, fast, shipped."</i> &middot; Always open to great teams &amp; interesting builds 🚀</sub>
+  <img src="./assets/footer.svg" alt="Clean, fast, shipped — Danish Farhan (Md Sonu)" width="100%" />
 </div>
