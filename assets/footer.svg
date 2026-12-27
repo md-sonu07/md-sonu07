@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="128" viewBox="0 0 1200 128" fill="none">
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="1200" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E2146"/>
+      <stop offset="55%" stop-color="#161834"/>
+      <stop offset="100%" stop-color="#0F1126"/>
+    </linearGradient>
+    <radialGradient id="fglow1" cx="10%" cy="50%" r="40%">
+      <stop offset="0%" stop-color="#8B7BFF" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#8B7BFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fglow2" cx="92%" cy="50%" r="35%">
+      <stop offset="0%" stop-color="#E8AA4C" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#E8AA4C" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="fgrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="rgba(255,255,255,0.04)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="128" rx="16" fill="url(#fbg)"/>
+  <rect width="1200" height="128" rx="16" fill="url(#fgrid)"/>
+  <rect width="1200" height="128" rx="16" fill="url(#fglow1)"/>
+  <rect width="1200" height="128" rx="16" fill="url(#fglow2)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="126.5" rx="15.25" stroke="rgba(255,255,255,0.12)" stroke-width="1.2"/>
+
+  <text x="52" y="56" fill="#F4F1EA" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="25" font-weight="800" letter-spacing="-0.5">"Clean, fast, shipped."</text>
+  <text x="52" y="88" fill="#BFC3E0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14.5" font-weight="500">Always open to great teams, software internships, full-stack roles &amp; interesting builds.</text>
+
+  <g transform="translate(934, 32)">
+    <rect width="214" height="30" rx="15" fill="rgba(52,211,153,0.12)" stroke="rgba(52,211,153,0.38)"/>
+    <circle cx="18" cy="15" r="4" fill="#34D399"/>
+    <text x="31" y="19.5" fill="#A7F3D0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="0.5">LET'S BUILD TOGETHER</text>
+  </g>
+  <text x="1148" y="88" text-anchor="end" fill="#E8AA4C" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="0.8">DANISHDEV.IN  ·  MD-SONU07</text>
+</svg>
