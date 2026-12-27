@@ -17,7 +17,7 @@ Building clean, fast, production-ready web apps with **React 19, Next.js 16, Nod
 ### 🧑‍💻 About Me
 
 - 🎓 **BCA Student (2024–2027)** at Vidya Vihar Institute of Technology (VVIT), Purnea
-- 🚀 Shipped **31 live web projects** across company SaaS, client portals, full-stack products & practice builds
+- 🚀 Shipped **38 projects (31 live)** across company SaaS, client portals, full-stack products & practice builds
 - 🔐 Focused on **JWT rotation, HttpOnly cookies, RBAC, Zod validation, REST APIs, and Linux VPS deployments (Nginx & PM2)**
 - 🤝 Open to **software engineering internships, full-stack roles, and freelance projects**
 
@@ -48,7 +48,7 @@ Building clean, fast, production-ready web apps with **React 19, Next.js 16, Nod
 | **ClixCLI** | Web App | Generate production-ready backend systems in seconds | [Live](https://clix-website.vercel.app/) · [Code](https://github.com/md-sonu07/clix) |
 | **Kyro** | Desktop | Autonomous AI desktop agent (Electron + FastAPI + Playwright) | [Code](https://github.com/md-sonu07/Kyro) |
 
-👉 Browse all **31 live projects** at **[danishdev.in/projects/all](https://danishdev.in/projects/all)**
+👉 Browse all **38 projects (31 live)** at **[danishdev.in/projects/all](https://danishdev.in/projects/all)**
 
 ---
 
