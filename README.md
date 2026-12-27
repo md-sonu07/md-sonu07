@@ -1,17 +1,14 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/md-sonu07/danish.dev/main/public/og_img.jpg" alt="Danish Farhan (Md Sonu) — Software Engineer & Full-Stack Developer" width="100%" />
+<img src="./assets/header.svg" alt="Danish Farhan (Md Sonu) — Full-Stack Developer" width="100%" />
 
-# 👋 Hi, I'm **Danish Farhan (Md Sonu)**
+<br/><br/>
 
-**Software Engineer & Full-Stack Developer** from Araria, Bihar, India  
-Building clean, fast, production-ready web apps, APIs, developer tools & AI systems.
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-danishdev.in-1E2452?style=for-the-badge&logo=googlechrome&logoColor=white)](https://danishdev.in/)
-[![All Projects](https://img.shields.io/badge/Projects-38%20(%2031%20Live%20)-1E6B45?style=for-the-badge)](https://danishdev.in/projects/all)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-md--sonu-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-sonu/)
-[![Instagram](https://img.shields.io/badge/Instagram-danish__farhan07-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/danish_farhan07/)
-[![Email](https://img.shields.io/badge/Email-mdd301396%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mdd301396@gmail.com)
+<a href="https://danishdev.in/"><strong>🌐 Portfolio (danishdev.in)</strong></a> &nbsp;·&nbsp;
+<a href="https://danishdev.in/projects/all"><strong>🚀 All 38 Projects (31 Live)</strong></a> &nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/md-sonu/"><strong>💼 LinkedIn</strong></a> &nbsp;·&nbsp;
+<a href="https://www.instagram.com/danish_farhan07/"><strong>📸 Instagram</strong></a> &nbsp;·&nbsp;
+<a href="mailto:mdd301396@gmail.com"><strong>✉️ Email</strong></a>
 
 </div>
 
@@ -21,10 +18,20 @@ Building clean, fast, production-ready web apps, APIs, developer tools & AI syst
 
 - 🎓 **BCA Student (2024–2027)** at **Vidya Vihar Institute of Technology (VVIT)**, Purnea
 - 📦 **49 GitHub repositories** (`27 public` · `22 private`) · **38 portfolio projects** (**31 live in production**)
-- 🏢 Shipping SaaS, ERP & client platforms across **CRMS TECH** (`crmstech.com`, `prayogshala.cc`, `school`, `studio`, `view`, `digitalmitra`, `jobs`)
+- 🏢 Shipping SaaS, ERP & client platforms under **CRMS TECH** (`crmstech.com`, `prayogshala.cc`, `school`, `studio`, `view`, `digitalmitra`, `jobs`)
 - 🔐 Experienced with **JWT & Refresh Rotation, HttpOnly Cookies, RBAC, bcrypt, Zod, Helmet, Rate Limiting & Razorpay Webhooks**
-- 🐳 Working with **NestJS, Docker, AWS (Floci), Linux VPS, Nginx, PM2 & GitHub Actions CI/CD**
-- 🤝 Open to **software engineering internships, full-stack roles, and freelance projects**
+- 🐳 Building with **NestJS, Docker, AWS (Floci), Linux VPS, Nginx, PM2 & GitHub Actions CI/CD**
+- 🤝 Open to **software engineering internships, full-stack developer roles, and freelance projects**
+
+---
+
+### 📊 GitHub Analytics
+
+<div align="center">
+  <img src="./assets/stats.svg" alt="GitHub Overview and Top Languages for md-sonu07" width="100%" />
+</div>
+
+> *Verified snapshot of `md-sonu07` repositories &amp; deployed projects · hosted directly in this repo for instant loading.*
 
 ---
 
@@ -35,7 +42,7 @@ Building clean, fast, production-ready web apps, APIs, developer tools & AI syst
   <br/><br/>
   <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,redux,nodejs,express,nestjs,django,fastapi,laravel&perline=11" alt="Frameworks" />
   <br/><br/>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,docker,aws,linux,nginx,githubactions,git,github,vercel,electron,jest,vitest&perline=14" alt="Databases, Cloud & Tools" />
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,docker,aws,linux,nginx,githubactions,git,github,vercel,electron,jest,vitest&perline=14" alt="Databases, Cloud and Tools" />
 </div>
 
 <br/>
@@ -47,7 +54,7 @@ Building clean, fast, production-ready web apps, APIs, developer tools & AI syst
 | **Backend & APIs** | Node.js, Express.js, **NestJS**, Django REST Framework, FastAPI, Laravel, Socket.IO, SSE, REST APIs, MVC |
 | **Databases & Media** | MongoDB, MongoDB Atlas, Mongoose, MySQL, SQLite, Aggregation & Indexing, ImageKit |
 | **Auth & Security** | JWT & Refresh Rotation, HttpOnly Cookies, RBAC, bcrypt, Zod Validation, Helmet, CORS, Rate Limiting, Razorpay Webhooks |
-| **Cloud, DevOps & Infra** | **Docker**, **Docker Compose**, **AWS** (Local Floci workflows), Linux VPS & SSH, Nginx, PM2, GitHub Actions CI/CD, Vercel, Hostinger (`.htaccess`) |
+| **Cloud, DevOps & Infra** | **Docker**, **Docker Compose**, **AWS** (Floci local workflows), Linux VPS & SSH, Nginx, PM2, GitHub Actions CI/CD, Vercel, Hostinger (`.htaccess`) |
 | **AI, Desktop & Extensions** | Electron, Playwright, ONNX (`u2netp`), Chrome Extensions (Manifest V3), CLI Tooling (`clix-cli`), WebXR / Mixed Reality |
 | **Testing & Quality** | Jest, Supertest, Vitest, Pytest, PHPUnit, ESLint, Oxlint, Prettier, Laravel Pint |
 
@@ -55,17 +62,14 @@ Building clean, fast, production-ready web apps, APIs, developer tools & AI syst
 
 ### 📈 Progress & Focus Areas
 
-| Area | Focus | Status |
+| Area | Focus | Progress |
 | :--- | :--- | :--- |
 | **Full-Stack Web (MERN & Next.js)** | `React 19`, `Next.js 16`, `Node`, `MongoDB` — 31 live apps shipped | `██████████` Production |
-| **Python & Django APIs** | `Django REST`, `SkoolNet`, `MomScrunch`, `Ledgero`, `CareerSync`, `FastAPI` | `█████████░` Strong |
+| **Python & Django APIs** | `Django REST`, `FastAPI`, `SkoolNet`, `MomScrunch`, `Ledgero`, `CareerSync` | `█████████░` Strong |
 | **TypeScript & Architecture** | `NestJS`, monorepos (`Kyro`, `BugsCopy`, `NEST-Practice`), `Clix` | `████████░░` Active |
 | **Docker, AWS & DevOps** | `Docker`, `Compose`, `AWS Floci`, `Nginx`, `PM2`, `GitHub Actions` | `███████░░░` Building |
 | **AI Agents & Automation** | `Kyro` (Electron + FastAPI + Playwright), `CafeSnap` (ONNX), `AI-Learning` | `██████░░░░` Exploring |
 | **Core CS & Systems** | `C`, `C++`, CLI tooling (`C-Calculator-Project`, `C-Programs`) | `███████░░░` Solid |
-
-**Repository Language Breakdown (49 repos):**  
-`JavaScript (30)` · `HTML (8)` · `TypeScript (4)` · `Python (2)` · `C (2)` · `Shell (1)`
 
 ---
 
@@ -114,20 +118,7 @@ Building clean, fast, production-ready web apps, APIs, developer tools & AI syst
 | **NEST-Practice** | Backend Lab | `NestJS` `TypeScript` `Docker` | [Code](https://github.com/md-sonu07/NEST-Practice) |
 | **AWS-floci** | Cloud Lab | `AWS` `Floci` `Shell` | [Code](https://github.com/md-sonu07/AWS-floci) |
 
-👉 Explore the complete interactive archive at **[danishdev.in/projects/all](https://danishdev.in/projects/all)**
-
----
-
-### 📊 GitHub Analytics
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=md-sonu07&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=md-sonu07&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
-</div>
-<br/>
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=md-sonu07&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
+👉 Browse the complete interactive archive at **[danishdev.in/projects/all](https://danishdev.in/projects/all)**
 
 ---
 
@@ -139,6 +130,17 @@ Building clean, fast, production-ready web apps, APIs, developer tools & AI syst
 
 ---
 
+### 📬 Connect With Me
+
+| Platform | Link |
+| :--- | :--- |
+| **Portfolio** | [danishdev.in](https://danishdev.in/) |
+| **All Projects** | [danishdev.in/projects/all](https://danishdev.in/projects/all) |
+| **LinkedIn** | [linkedin.com/in/md-sonu](https://www.linkedin.com/in/md-sonu/) |
+| **Instagram** | [@danish_farhan07](https://www.instagram.com/danish_farhan07/) |
+| **Email** | [mdd301396@gmail.com](mailto:mdd301396@gmail.com) |
+
 <div align="center">
+  <br/>
   <sub><i>"Clean, fast, shipped."</i> &middot; Always open to great teams &amp; interesting builds 🚀</sub>
 </div>
