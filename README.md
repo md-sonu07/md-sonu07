@@ -1,90 +1,65 @@
-## 🎉 Welcome to My GitHub Universe! 🌌🚀
-
-### 👋 Hey there! I'm **Md Sonu**, also known as **Danish Farhan**. Feel free to call me by whichever name suits you best! 😃
----
-### 💻 **Innovative Full-Stack Developer | MERN Stack Aficionado** 💡
-
-- 🎓 **BCA Student (2024-2027)** @ Arya Bhat Knowledge University
-- 💻 Passionate Full-Stack Developer from **Araria, Bihar**
-- 🚀 Specializing in **JavaScript, React.js, Tailwind CSS, Node.js, and MongoDB**
-- 🌱 Constantly learning and improving my **coding & problem-solving skills**
-- 🛠️ Enjoys working with **APIs, databases, and scalable architectures**
-- 🎯 **Aspiration:** Building an **interactive & scalable**
-- 🤝 Open to **exciting projects & collaborations**
-- 📢 Actively sharing knowledge & contributing to the **developer community**
-
----
-### 📊 Programming Status:
-
-
-
-<table align="center">
-    <tr>
-        <td>
-            <h2>Technology Proficiency</h2>
-            <table align="center" border="1" cellspacing="0" cellpadding="8">
-                <tr>
-                    <th>Technology</th>
-                    <th>Proficiency</th>
-                </tr>
-                <tr>
-                    <td><strong>HTML</strong></td>
-                    <td><img src="https://img.shields.io/badge/HTML-95%25-orange" alt="HTML" /></td>
-                </tr>
-                <tr>
-                    <td><strong>CSS</strong></td>
-                    <td><img src="https://img.shields.io/badge/CSS-95%25-blue" alt="CSS" /></td>
-                </tr>
-                <tr>
-                    <td><strong>JavaScript</strong></td>
-                    <td><img src="https://img.shields.io/badge/JavaScript-80%25-yellow" alt="JavaScript" /></td>
-                </tr>
-                <tr>
-                    <td><strong>React JS</strong></td>
-                    <td><img src="https://img.shields.io/badge/React-90%25-lightblue" alt="React JS" /></td>
-                </tr>
-                <tr>
-                    <td><strong>C Language</strong></td>
-                    <td><img src="https://img.shields.io/badge/C-70%25-green" alt="C Language" /></td>
-                </tr>
-            </table>
-        </td>
-    </tr>
-</table>
-
-### ⚡ Tech Stack & Tools:
-
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,tailwind,js,react,nodejs,express,mongodb,git,github" alt="Tech Stack" />
+
+# 👋 Hi, I'm **Danish Farhan (Md Sonu)**
+
+**Software Engineer & Full-Stack Developer** from Araria, Bihar, India  
+Building clean, fast, production-ready web apps with **React 19, Next.js 16, Node.js, MongoDB & Django**.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-danishdev.in-1E2452?style=for-the-badge&logo=googlechrome&logoColor=white)](https://danishdev.in/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-md--sonu-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-sonu/)
+[![Instagram](https://img.shields.io/badge/Instagram-danish__farhan07-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/danish_farhan07/)
+[![Email](https://img.shields.io/badge/Email-mdd301396%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mdd301396@gmail.com)
+
 </div>
 
 ---
 
-### 📊 GitHub Insights & Achievements:
+### 🧑‍💻 About Me
+
+- 🎓 **BCA Student (2024–2027)** at Vidya Vihar Institute of Technology (VVIT), Purnea
+- 🚀 Shipped **31 live web projects** across company SaaS, client portals, full-stack products & practice builds
+- 🔐 Focused on **JWT rotation, HttpOnly cookies, RBAC, Zod validation, REST APIs, and Linux VPS deployments (Nginx & PM2)**
+- 🤝 Open to **software engineering internships, full-stack roles, and freelance projects**
+
+---
+
+### ⚡ Tech Stack & Tools
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,redux,nodejs,express,django,laravel,mongodb,python,php,c,git,github,nginx,linux,vercel" alt="Tech Stack" />
+</div>
+
+---
+
+### 🚀 Featured Live Projects
+
+| Project | Category | Description | Links |
+| :--- | :--- | :--- | :--- |
+| **CRMSTECH** | Company | Software company platform for web, mobile, CRM/ERP & AI services | [Live](https://crmstech.com/) |
+| **Prayogshala** | Company | STEM education, robotics kits, drones & school lab setup platform | [Live](https://www.prayogshala.cc/) |
+| **CRMS School / Studio / View** | Company | School ERP, multi-vertical studio SaaS & smart classroom OS | [School](https://school.crmstech.com/) · [Studio](https://studio.crmstech.com/) · [View](https://view.crmstech.com/) |
+| **Zoya Education Center** | Client | Jobs, results, admit cards & exam syllabi portal | [Live](https://zoyaeducation.com/) · [Code](https://github.com/md-sonu07/zeck) |
+| **Raksha Hostels & Tour** | Client | Student living platform (Greater Noida) & Kashmir tour packages | [Hostels](https://rakshahostel.com/) · [Tour](https://rakshatour.com/) |
+| **WasteChakra** | Web App | Smart waste management, pickups & eco-reward ecosystem | [Live](https://waste-chakra.vercel.app/) · [Code](https://github.com/md-sonu07/WasteChakra) |
+| **SkoolNet** | Web App | School management platform with dashboard & analytics | [Live](https://skoolnet-g481-olive.vercel.app/) · [Code](https://github.com/md-sonu07/skoolnet) |
+| **MomScrunch** | Web App | E-commerce storefront for traditional thekua & achar | [Live](https://momscrunch.vercel.app/) · [Code](https://github.com/md-sonu07/momscrunch) |
+| **Ledgero** | Web App | Business management & GST billing platform | [Live](https://ledgero-dusky.vercel.app/) · [Code](https://github.com/md-sonu07/Ledgero) |
+| **CareerSync** | Web App | AI skill gap analysis, roadmaps & internship matching | [Live](https://careersync-omega.vercel.app/) · [Code](https://github.com/md-sonu07/careersync) |
+| **ClixCLI** | Web App | Generate production-ready backend systems in seconds | [Live](https://clix-website.vercel.app/) · [Code](https://github.com/md-sonu07/clix) |
+| **Kyro** | Desktop | Autonomous AI desktop agent (Electron + FastAPI + Playwright) | [Code](https://github.com/md-sonu07/Kyro) |
+
+👉 Browse all **31 live projects** at **[danishdev.in/projects/all](https://danishdev.in/projects/all)**
+
+---
+
+### 📊 GitHub Stats
+
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=md-sonu07&theme=tokyonight" alt="GitHub Streak" />
 </div>
 
 ---
 
-### 🚀 Noteworthy Projects:
-
-📌 **[React JS 15 Days](https://github.com/md-sonu07/react-js-15-days)** - A structured learning plan for mastering React.js 🚀
-
-📌 **[Movie Website](https://github.com/md-sonu07/movie-website)** - A dynamic movie browsing website 🎬
-
-📌 **[C Programming Repository](https://github.com/md-sonu07/c-programming)** - C programming exercises and notes 💻
-
----
-
-### 🤝 Connect with Me:
-
 <div align="center">
-  <a href="https://linkedin.com/in/md-sonu07"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/md-sonu07"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://danishfarhan.dev"><img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=web&logoColor=white" alt="Portfolio" /></a>
+  <sub><i>"Clean, fast, shipped."</i></sub>
 </div>
-
----
-
-💡 _"Code, Learn, and Grow!"_ 🚀
