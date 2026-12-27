@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="252" viewBox="0 0 1200 252" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="252" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E2146"/>
+      <stop offset="55%" stop-color="#161834"/>
+      <stop offset="100%" stop-color="#0F1126"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="18%" cy="20%" r="45%">
+      <stop offset="0%" stop-color="#8B7BFF" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#8B7BFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="85%" cy="80%" r="40%">
+      <stop offset="0%" stop-color="#E8AA4C" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#E8AA4C" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="rgba(255,255,255,0.045)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="252" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="252" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="252" rx="18" fill="url(#glow1)"/>
+  <rect width="1200" height="252" rx="18" fill="url(#glow2)"/>
+  <rect x="1" y="1" width="1198" height="250" rx="17" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+
+  <g transform="translate(64, 42)">
+    <rect width="276" height="28" rx="14" fill="rgba(52,211,153,0.12)" stroke="rgba(52,211,153,0.35)"/>
+    <circle cx="16" cy="14" r="4" fill="#34D399"/>
+    <text x="29" y="18.5" fill="#A7F3D0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="0.4">OPEN TO INTERNSHIPS &amp; ROLES</text>
+  </g>
+
+  <text x="64" y="122" fill="#F4F1EA" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="52" font-weight="800" letter-spacing="-1.2">Danish Farhan <tspan fill="#A99CF6" font-weight="500" font-size="32">(Md Sonu)</tspan></text>
+  <text x="64" y="160" fill="#E3E6F6" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="600">Full-Stack Developer &amp; Software Engineer</text>
+  <text x="64" y="189" fill="#B5B9D8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="500">MERN  ·  Next.js  ·  Django  ·  NestJS  ·  Docker  ·  AWS</text>
+  <text x="64" y="218" fill="#E8AA4C" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" letter-spacing="0.8">ARARIA, BIHAR, INDIA  ·  DANISHDEV.IN  ·  "CLEAN, FAST, SHIPPED."</text>
+
+  <g transform="translate(916, 62)" opacity="0.96">
+    <rect width="220" height="128" rx="14" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.14)"/>
+    <circle cx="20" cy="20" r="4.5" fill="#F87171"/>
+    <circle cx="35" cy="20" r="4.5" fill="#FBBF24"/>
+    <circle cx="50" cy="20" r="4.5" fill="#34D399"/>
+    <text x="20" y="54" fill="#A78BFA" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">$ whoami</text>
+    <text x="20" y="79" fill="#F4F1EA" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">49 repos · 31 live</text>
+    <text x="20" y="104" fill="#6EE7B7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">status: shipping ✓</text>
+  </g>
+</svg>
